@@ -1,4 +1,4 @@
-# 🤖 Daddy AI
+# 🤖 Resume AI
 
 Daddy AI is your personal AI-powered interview and feedback assistant.  
 It analyzes your **resume** and **job description (JD)** to generate:  
