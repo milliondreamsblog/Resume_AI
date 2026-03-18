@@ -1,6 +1,6 @@
 # 🤖 Resume AI
 
-Daddy AI is your personal AI-powered interview and feedback assistant.  
+Resume AI is your personal AI-powered interview and feedback assistant.  
 It analyzes your **resume** and **job description (JD)** to generate:  
 - 📋 Detailed feedback  
 - 🎯 Personalized interview questions  
@@ -16,8 +16,7 @@ Follow these steps to set up Daddy AI locally:
 
 ### 1. Clone the Repository
 ```
-git clone https://github.com/ad1tyayadav/daddy-ai
-cd daddy-ai
+https://github.com/milliondreamsblog/Resume_AI.git
 ```
 
 ### 2. Install Dependencies
